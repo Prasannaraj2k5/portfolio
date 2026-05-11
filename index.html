@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prasanna Raj K — Software Engineer & Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Prasanna Raj K — Full-Stack Developer, AI & IoT Enthusiast. MERN stack, Python, real-time systems, and published researcher.">
+  <meta name="keywords" content="Prasanna Raj, Full Stack Developer, Software Engineer, MERN, React, Node.js, AI, IoT, Portfolio">
+  <meta name="author" content="Prasanna Raj K">
+  <meta property="og:title" content="Prasanna Raj K — Software Engineer">
+  <meta property="og:description" content="Full-Stack Developer & AI/IoT Enthusiast building real-world solutions.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">PR.</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#publications">Research</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <canvas id="particle-canvas" style="position:absolute;inset:0;width:100%;height:100%;"></canvas>
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="hero-badge reveal">
+          <span class="dot"></span> Open to Opportunities
+        </div>
+        <h1 class="reveal reveal-delay-1">
+          Hi, I'm <span class="gradient">PRASANNA RAJ K</span>
+        </h1>
+        <p class="hero-subtitle reveal reveal-delay-2">
+          <span id="typing-text"></span><span class="cursor"></span>
+        </p>
+        <p class="hero-desc reveal reveal-delay-3" style="color: var(--text-secondary); margin-bottom: 2.5rem; font-size: 1.1rem; max-width: 500px;">
+          I engineer robust full-stack applications, intelligent AI integrations, and real-time IoT systems that solve complex, real-world problems.
+        </p>
+        <div class="hero-actions reveal reveal-delay-4">
+          <a href="#projects" class="btn btn-primary">View Projects ↓</a>
+          <a href="#contact" class="btn btn-outline">Get In Touch</a>
+        </div>
+        <div class="hero-stats reveal reveal-delay-4" style="justify-content: flex-start; margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid var(--glass-border);">
+          <div class="stat">
+            <div class="stat-number" data-target="5" data-suffix="+">0</div>
+            <div class="stat-label">Projects Built</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number" data-target="3" data-suffix="+">0</div>
+            <div class="stat-label">Internships</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number" data-target="300" data-suffix="+">0</div>
+            <div class="stat-label">LeetCode</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number" data-target="1" data-suffix="">0</div>
+            <div class="stat-label">Research Paper</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image reveal reveal-delay-2">
+        <div class="image-wrapper">
+          <img src="profile.jpeg" alt="Prasanna Raj K" class="profile-pic">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="section-header">
+      <p class="section-label reveal">// About Me</p>
+      <h2 class="section-title reveal">Building Software That <span class="gradient">Solves Real Problems</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          I am an Electronics and Communication Engineering undergraduate with a strong passion for software engineering. My expertise spans full-stack web development, artificial intelligence integration, and IoT systems. With professional experience interning at <strong>NIT Trichy</strong> and <strong>Cognifyz Technologies</strong>, I have built production-ready systems, optimized performance, and published research on AI-based road anomaly detection in the <strong>IJIRT</strong> journal.
+        </p>
+        <p>
+          I specialize in the MERN stack, Python, and real-time event-driven architectures. I thrive on building scalable, impact-driven solutions—whether it's a smart city health platform, a lost-and-found system, or an emotion-aware vehicle safety network.
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-card">
+            <div class="icon">🎓</div>
+            <h4>B.Tech ECE</h4>
+            <p>KARE · CGPA 8.22/10</p>
+          </div>
+          <div class="highlight-card">
+            <div class="icon">📝</div>
+            <h4>Published Researcher</h4>
+            <p>IJIRT Journal · 2026</p>
+          </div>
+          <div class="highlight-card">
+            <div class="icon">💻</div>
+            <h4>300+ LeetCode</h4>
+            <p>Problems Solved</p>
+          </div>
+          <div class="highlight-card">
+            <div class="icon">🏆</div>
+            <h4>Multiple Winner</h4>
+            <p>Hackathons & Competitions</p>
+          </div>
+        </div>
+      </div>
+      <div class="about-info-cards reveal reveal-delay-1">
+        <div class="info-card">
+          <p class="info-card-label">Education</p>
+          <h3>B.Tech in Electronics & Communication Engineering</h3>
+          <p>Kalasalingam Academy of Research and Education · 2023 – Present · CGPA: 8.22/10</p>
+        </div>
+        <div class="info-card">
+          <p class="info-card-label">Higher Secondary</p>
+          <h3>Class XII (HSC) — 88%</h3>
+          <p>St. Mary of Leuca Matriculation Higher Secondary School · 2022 – 2023</p>
+        </div>
+        <div class="info-card">
+          <p class="info-card-label">Location</p>
+          <h3>Madurai, Tamil Nadu</h3>
+          <p>Seeking software engineering roles with systems thinking and cross-domain impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="section-header">
+      <p class="section-label reveal">// Experience</p>
+      <h2 class="section-title reveal">Professional <span class="gradient">Journey</span></h2>
+      <p class="section-desc reveal">Internships and roles that shaped my engineering mindset.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-date">Aug 2025 – Sep 2025</span>
+          <h3>Frontend Web Development Intern</h3>
+          <p class="company">AICTE & IBM SkillBuild</p>
+          <ul>
+            <li>Gained hands-on exposure to cloud fundamentals, backend workflows, and scalable systems.</li>
+            <li>Applied industry-standard development practices using Git version control.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-date">Jul 2025 – Aug 2025</span>
+          <h3>Software Development Intern</h3>
+          <p class="company">Cognifyz Technologies</p>
+          <ul>
+            <li>Developed Python applications with CRUD operations and database integration.</li>
+            <li>Improved data handling performance by 25% through debugging and optimization.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-card">
+          <span class="timeline-date">May 2025 – Jun 2025</span>
+          <h3>Web Development Intern</h3>
+          <p class="company">National Institute of Technology, Tiruchirappalli (NIT Trichy) — Computer Support Group</p>
+          <ul>
+            <li>Optimized frontend code and static assets, achieving a 32% reduction in page load time.</li>
+            <li>Built responsive UI components using HTML, CSS, and Bootstrap.</li>
+            <li>Assisted in migrating legacy PHP modules to the Drupal CMS framework.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section" id="projects">
+    <div class="section-header">
+      <p class="section-label reveal">// Projects</p>
+      <h2 class="section-title reveal">Things I've <span class="gradient">Built</span></h2>
+      <p class="section-desc reveal">Real-world applications spanning full-stack, AI, and IoT domains.</p>
+    </div>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-card-header">
+          <div class="project-icon">🔍</div>
+          <div class="project-links">
+            <a href="https://github.com/prasannaraj2k5" target="_blank" title="GitHub">⟨/⟩</a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3>FindIt — Lost & Found Platform</h3>
+          <p>Scalable full-stack lost & found platform with real-time features, reducing manual effort by ~60%. Smart matching algorithm with ~80–90% accuracy and secure JWT-based claim verification.</p>
+          <div class="project-tags">
+            <span>React</span><span>Node.js</span><span>MongoDB</span><span>Socket.IO</span><span>JWT</span><span>Cloudinary</span><span>Tailwind</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-card-header">
+          <div class="project-icon">🏙️</div>
+          <div class="project-links">
+            <a href="https://github.com/prasannaraj2k5" target="_blank" title="GitHub">⟨/⟩</a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3>CivicEye+ — Smart City Health Platform</h3>
+          <p>Smart civic issue reporting with interactive maps and real-time analytics. Features a health risk scoring engine (0–100) and duplicate detection with upvoting system.</p>
+          <div class="project-tags">
+            <span>JavaScript</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Leaflet.js</span><span>Chart.js</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-2">
+        <div class="project-card-header">
+          <div class="project-icon">⚡</div>
+          <div class="project-links">
+            <a href="https://github.com/prasannaraj2k5" target="_blank" title="GitHub">⟨/⟩</a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3>Smart Electric Fencing System</h3>
+          <p>Real-time monitoring with Flask & OpenCV, processing sensor and vision data to classify threats. AI detection with Telegram notifications and dynamic rule-based automation.</p>
+          <div class="project-tags">
+            <span>Python</span><span>Flask</span><span>OpenCV</span><span>REST APIs</span><span>ESP32</span><span>Roboflow</span><span>Telegram</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-card-header">
+          <div class="project-icon">📊</div>
+          <div class="project-links">
+            <a href="https://github.com/prasannaraj2k5" target="_blank" title="GitHub">⟨/⟩</a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3>InsightAI — Document Analytics</h3>
+          <p>Full-stack platform analyzing Excel, PDF, and DOC files with AI/NLP for resume screening, summarization, and key information extraction. Interactive dashboards for real-time insights.</p>
+          <div class="project-tags">
+            <span>React</span><span>Node.js</span><span>MongoDB</span><span>Express</span><span>NLP</span><span>Tailwind</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal reveal-delay-1">
+        <div class="project-card-header">
+          <div class="project-icon">🚗</div>
+          <div class="project-links">
+            <a href="https://github.com/prasannaraj2k5" target="_blank" title="GitHub">⟨/⟩</a>
+          </div>
+        </div>
+        <div class="project-card-body">
+          <h3>AURA V2 — Emotion-Aware Vehicle Control</h3>
+          <p>Real-time driver monitoring using AI emotion detection and sensor data, enabling automated safety responses within &lt;2 seconds. WebSocket architecture for live telemetry and control.</p>
+          <div class="project-tags">
+            <span>Node.js</span><span>Socket.IO</span><span>OpenCV</span><span>face-api.js</span><span>ESP32</span><span>WebSockets</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-header">
+      <p class="section-label reveal">// Tech Stack</p>
+      <h2 class="section-title reveal">Skills & <span class="gradient">Technologies</span></h2>
+    </div>
+    <div class="skills-grid">
+
+      <div class="skill-category reveal">
+        <div class="skill-category-header">
+          <div class="skill-category-icon">💻</div>
+          <h3>Programming Languages</h3>
+        </div>
+        <div class="skill-list">
+          <span class="skill-tag">Python</span><span class="skill-tag">JavaScript</span>
+          <span class="skill-tag">Java</span><span class="skill-tag">C</span><span class="skill-tag">MATLAB</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-1">
+        <div class="skill-category-header">
+          <div class="skill-category-icon">🌐</div>
+          <h3>Full-Stack Development</h3>
+        </div>
+        <div class="skill-list">
+          <span class="skill-tag">React.js</span><span class="skill-tag">Node.js</span>
+          <span class="skill-tag">Express.js</span><span class="skill-tag">MongoDB</span>
+          <span class="skill-tag">SQL</span><span class="skill-tag">HTML</span>
+          <span class="skill-tag">CSS</span><span class="skill-tag">Bootstrap</span>
+          <span class="skill-tag">REST APIs</span><span class="skill-tag">JWT Auth</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-2">
+        <div class="skill-category-header">
+          <div class="skill-category-icon">🤖</div>
+          <h3>AI / ML / Computer Vision</h3>
+        </div>
+        <div class="skill-list">
+          <span class="skill-tag">OpenCV</span><span class="skill-tag">CNN</span>
+          <span class="skill-tag">Image Processing</span><span class="skill-tag">Face Detection</span>
+          <span class="skill-tag">Gaze Detection</span><span class="skill-tag">Supervised Learning</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-category-header">
+          <div class="skill-category-icon">⚙️</div>
+          <h3>Core CS & Engineering</h3>
+        </div>
+        <div class="skill-list">
+          <span class="skill-tag">Data Structures</span><span class="skill-tag">OOP</span>
+          <span class="skill-tag">SDLC</span><span class="skill-tag">System Design</span>
+          <span class="skill-tag">Debugging</span><span class="skill-tag">Agile</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-1">
+        <div class="skill-category-header">
+          <div class="skill-category-icon">☁️</div>
+          <h3>Backend, Cloud & Systems</h3>
+        </div>
+        <div class="skill-list">
+          <span class="skill-tag">API Design</span><span class="skill-tag">Client–Server</span>
+          <span class="skill-tag">Edge Computing</span><span class="skill-tag">Edge AI</span>
+          <span class="skill-tag">AWS/GCP</span>
+        </div>
+      </div>
+
+      <div class="skill-category reveal reveal-delay-2">
+        <div class="skill-category-header">
+          <div class="skill-category-icon">🛠️</div>
+          <h3>Tools & Platforms</h3>
+        </div>
+        <div class="skill-list">
+          <span class="skill-tag">Git</span><span class="skill-tag">GitHub</span>
+          <span class="skill-tag">Linux</span><span class="skill-tag">VS Code</span>
+          <span class="skill-tag">Postman</span><span class="skill-tag">Figma</span>
+          <span class="skill-tag">Power BI</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section class="section" id="publications">
+    <div class="section-header">
+      <p class="section-label reveal">// Research</p>
+      <h2 class="section-title reveal">Published <span class="gradient">Work</span></h2>
+    </div>
+    <div class="publication-card reveal">
+      <p class="pub-journal">IJIRT — International Journal of Innovative Research in Technology · Jan 2026</p>
+      <h3>AI-Powered Real-Time Road Anomaly Detection Using YOLO-Based Models and IoT Integration</h3>
+      <a href="https://ijirt.org/publishedpaper/IJIRT191454_PAPER.pdf" target="_blank" class="pub-link">
+        Read Paper →
+      </a>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section class="section" id="certifications">
+    <div class="section-header">
+      <p class="section-label reveal">// Certifications</p>
+      <h2 class="section-title reveal"><span class="gradient">Credentials</span> & Training</h2>
+    </div>
+    <div class="certs-grid">
+      <div class="cert-card reveal">
+        <div class="cert-icon">🏦</div>
+        <div class="cert-info">
+          <h4>Software Engineering Job Simulation</h4>
+          <p>JPMorgan Chase & Co. (Forage) — Kafka, H2 DB, REST APIs</p>
+          <p class="cert-date">Jan 2026</p>
+        </div>
+      </div>
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-icon">🔄</div>
+        <div class="cert-info">
+          <h4>Agile Scrum in Practice</h4>
+          <p>Infosys (Springboard)</p>
+          <p class="cert-date">Apr 2026</p>
+        </div>
+      </div>
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-icon">📡</div>
+        <div class="cert-info">
+          <h4>IoT Network Specialist Programme</h4>
+          <p>Reliance Foundation</p>
+          <p class="cert-date">Apr 2025</p>
+        </div>
+      </div>
+      <div class="cert-card reveal">
+        <div class="cert-icon">🐍</div>
+        <div class="cert-info">
+          <h4>Python 3.4.3 Training</h4>
+          <p>IIT Bombay</p>
+          <p class="cert-date">May 2024</p>
+        </div>
+      </div>
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-icon">📘</div>
+        <div class="cert-info">
+          <h4>C, C++, Python with Data Science & Java</h4>
+          <p>Code Galatta Technologies</p>
+          <p class="cert-date">Feb 2024</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENTS -->
+  <section class="section" id="achievements">
+    <div class="section-header">
+      <p class="section-label reveal">// Achievements</p>
+      <h2 class="section-title reveal">Wins & <span class="gradient">Recognition</span></h2>
+    </div>
+    <div class="achievements-grid">
+      <div class="achievement-card reveal">
+        <span class="trophy">🥇</span>
+        <p>Winner — PaperPaloza, SRM Institute</p>
+        <span class="year">2025</span>
+      </div>
+      <div class="achievement-card reveal reveal-delay-1">
+        <span class="trophy">🥇</span>
+        <p>Winner — DataFlix Hackathon, SRM Institute</p>
+        <span class="year">2025</span>
+      </div>
+      <div class="achievement-card reveal reveal-delay-2">
+        <span class="trophy">🥇</span>
+        <p>Winner — Paper Presentation on AI in Road Safety, Mepco Schlenk</p>
+        <span class="year">2026</span>
+      </div>
+      <div class="achievement-card reveal">
+        <span class="trophy">🥈</span>
+        <p>Runner-Up — Web Development Competition, Mepco Schlenk</p>
+        <span class="year">2026</span>
+      </div>
+      <div class="achievement-card reveal reveal-delay-1">
+        <span class="trophy">💡</span>
+        <p>Solved 300+ LeetCode Problems</p>
+        <span class="year">Ongoing</span>
+      </div>
+      <div class="achievement-card reveal reveal-delay-2">
+        <span class="trophy">🏅</span>
+        <p>Top 5 Finalist — Mobility Hackathon, KPR College</p>
+        <span class="year">2025</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- AFFILIATIONS (small section) -->
+  <section class="section" id="affiliations" style="padding-top:0;">
+    <div class="section-header">
+      <p class="section-label reveal">// Affiliations</p>
+      <h2 class="section-title reveal">Professional <span class="gradient">Network</span></h2>
+    </div>
+    <div class="achievements-grid">
+      <div class="achievement-card reveal">
+        <span class="trophy">🎓</span>
+        <p>Campus Ambassador — IIT Bombay</p>
+        <span class="year"></span>
+      </div>
+      <div class="achievement-card reveal reveal-delay-1">
+        <span class="trophy">🔬</span>
+        <p>ACM SIGBED — Technical Member, KARE Chapter</p>
+        <span class="year"></span>
+      </div>
+      <div class="achievement-card reveal reveal-delay-2">
+        <span class="trophy">⚡</span>
+        <p>IEEE Education Society — Technical Member</p>
+        <span class="year"></span>
+      </div>
+      <div class="achievement-card reveal">
+        <span class="trophy">🥷</span>
+        <p>Core Member — Coding Ninjas, KARE Chapter</p>
+        <span class="year"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact-section" id="contact">
+    <div class="section-header">
+      <p class="section-label reveal">// Contact</p>
+      <h2 class="section-title reveal">Let's <span class="gradient">Connect</span></h2>
+      <p class="section-desc reveal">I'm always open to new opportunities, collaborations, and conversations.</p>
+    </div>
+    <div class="contact-links reveal">
+      <a href="mailto:prasannaraj2k5@gmail.com" class="contact-link">
+        ✉️ prasannaraj2k5@gmail.com
+      </a>
+      <a href="tel:+919962005819" class="contact-link">
+        📞 +91-9962005819
+      </a>
+      <a href="https://linkedin.com/in/prasanna2k5" target="_blank" class="contact-link">
+        🔗 LinkedIn
+      </a>
+      <a href="https://github.com/prasannaraj2k5" target="_blank" class="contact-link">
+        🐙 GitHub
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Designed & Built by <span class="gradient" style="font-weight:600;">Prasanna Raj K</span> · © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
